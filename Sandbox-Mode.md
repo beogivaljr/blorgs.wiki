@@ -23,6 +23,7 @@ Try out all the available base functions to figure what the do.
 * <More?>
 
 # Base Functions
+Low-level methods, built-in.
 
 ## Actions
 - Move (`Metasyntactic: Square`)
@@ -35,3 +36,6 @@ Try out all the available base functions to figure what the do.
 - Rotation (around axis)
 - Direction
 - Object
+
+# Custom Functions
+High-level method, made by each player through sandbox mode.
