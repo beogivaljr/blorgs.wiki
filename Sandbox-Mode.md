@@ -24,10 +24,10 @@ Try out all the available base functions to figure what the do.
 # Base Functions
 
 ## Actions
-- Move (Square)
-- Hold (Circle)
-- Jump (Triangle)
-- Interact/Instantiate/Attack (Cross)
+- Move (`Metasyntactic: Square`)
+- Hold (`Metasyntactic: Circle`)
+- Jump (`Metasyntactic: Triangle`)
+- Interact/Instantiate/Attack (`Metasyntactic: Cross`)
 
 ## Parameters
 - Location
