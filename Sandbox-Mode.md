@@ -29,7 +29,7 @@ Low-level methods, built-in.
 - Move (`Metasyntactic: Square`)
 - Hold (`Metasyntactic: Circle`)
 - Jump (`Metasyntactic: Triangle`)
-- Interact/Instantiate/Attack (`Metasyntactic: Cross`)
+- Interact/Instantiate/Attack/Mutate/Transform (`Metasyntactic: Cross`)
 
 ## Parameters
 - Location
