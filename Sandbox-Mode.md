@@ -20,3 +20,17 @@ Try out all the available base functions to figure what the do.
 * Buttons
 * Ropes to be cut
 * <More?>
+
+# Base Functions
+
+## Actions
+- Move (Square)
+- Hold (Circle)
+- Jump (Triangle)
+- Interact/Instantiate/Attack (Cross)
+
+## Parameters
+- Location
+- Rotation (around axis)
+- Direction
+- Object
