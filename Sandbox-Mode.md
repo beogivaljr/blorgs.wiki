@@ -38,4 +38,4 @@ Low-level methods, built-in.
 - Object
 
 # Custom Functions
-High-level method, made by each player through sandbox mode.
+High-level methods, created by each player while in sandbox mode.
