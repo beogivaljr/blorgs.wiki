@@ -12,6 +12,7 @@ Try out all the available base functions to figure what the do.
 # Characters
 * A representation of the main character somewhere, the elf or the necromancer
 * All the available, already discovered, minions scattered around the map
+* The goal of each player is to took his/her main character throughout the map
 
 # Items
 * Movable rock
