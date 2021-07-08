@@ -27,9 +27,12 @@ Low-level methods, built-in.
 
 ## Actions
 - Move (`Metasyntactic: Square`)
-- Hold (`Metasyntactic: Circle`)
+- Hold / Collect (`Metasyntactic: Circle`)
 - Jump (`Metasyntactic: Triangle`)
-- Interact/Instantiate/Attack/Mutate/Transform (`Metasyntactic: Cross`)
+- Mutate / Transform / Instantiate (`Metasyntactic: Cross`)
+- Idle / Sleep / Delay
+- Rotate around axis
+- Find the closest object of type
 
 ## Parameters
 - Location
