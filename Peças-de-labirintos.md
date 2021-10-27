@@ -1,0 +1,1 @@
+Essa página contém todas as possíveis peças que podem formar os labirintos do jogo.
