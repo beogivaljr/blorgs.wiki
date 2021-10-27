@@ -68,6 +68,7 @@ Ideia solta para eu lembrar depois: "Minion no botão, para eu chegar até o min
 
 # Peça D
 
+_(Describe meaning)_
 Botão quad
 
 **Exemplos (abstrato -> concreto):**
