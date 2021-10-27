@@ -4,6 +4,6 @@
 
 ### Níveis
 * [Sandbox](https://github.com/beogivaljr/blorgs/wiki/Sandbox-Mode)
-* Peças
+* **Peças**
   * [(A) Portão](https://github.com/beogivaljr/blorgs/wiki/Peça-A-(Portão))
   * [(B) Portais](https://github.com/beogivaljr/blorgs/wiki/Peça-B-(Portais))
