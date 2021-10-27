@@ -13,7 +13,7 @@ Será usado um portão que abre abaixando para dentro da terra. A primeira funç
 ## 1º Nível
 No primeiro nível o jogador será induzido a criar uma função com o nome `open(gate)`, e ele deve usar essa função para resolve-lo sem problemas. Nesse nível já será também introduzida uma escada que será importante para compreender o próximo nível.
 
-
+![](https://github.com/beogivaljr/blorgs/blob/4067fd6cb92156ec968eb8c9bf61c5e7ee976df8/doc_resources/level_design/piece_a/Blorgs%20Level%20Design.jpg)
 
 ## 2º Nível
 etc
