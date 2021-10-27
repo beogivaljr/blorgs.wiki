@@ -2,11 +2,11 @@
 
 Essa peça trata da questão de nomes que começam muito específicos mas deveriam ser mais genéricos.
 
-### Exemplos (específico -> genérico): 
+**Exemplos (específico -> genérico):**
 * `activateX()` -> `toggleX()`
 * `hide()` -> `toggleVisibility()`
 
-### Características gerais
+## Características gerais
 
 Será usado um portão que abre abaixando para dentro da terra. A primeira função dele é dar passagem para áreas que não podiam ser acessadas anteriormente. A segunda função é a de ponte, quando se estiver andando em cima do muro. A terceira é a de elevador, para levar o jogador até a parte de cima do muro.
 
