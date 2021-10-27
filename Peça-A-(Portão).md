@@ -3,8 +3,8 @@
 Essa peça trata da questão de nomes que começam muito específicos mas deveriam ser mais genéricos.
 
 Exemplos (específico -> genérico):
-* `activateX()` -> `toggleX()`
-* `hide()` -> `toggleVisibility()`
+* `activate_x()` -> `toggle_x()`
+* `hide()` -> `toggle_visibility()`
 
 ### Resumo
 
