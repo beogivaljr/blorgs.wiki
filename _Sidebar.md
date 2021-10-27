@@ -1,5 +1,5 @@
 # GDD
-**Geral**
+### Geral
 * [Resumo](https://github.com/beogivaljr/blorgs/wiki/Blorgs)
 
 **Níveis**
