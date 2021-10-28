@@ -1,6 +1,6 @@
 ## Características gerais
 ### Diretriz
-[_(Choose concrete words)_](https://hilton.org.uk/presentations/naming-guidelines#references)
+[_(Choose concrete words)_](https://hilton.org.uk/presentations/naming-guidelines#references){:target="_blank"}
 
 Essa peça trata da dificuldade de dar nome para coisas abstratas.
 
