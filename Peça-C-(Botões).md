@@ -16,7 +16,7 @@ A diferenciação será forçada usando funções específicas para tipos de bot
 
 ## 1º Nível
 
-![](https://github.com/beogivaljr/blorgs/blob/2328635469aac144944156e4a3c203749e5c161d/doc_resources/level_design/piece_c/Blorgs%20Level%20Design.png)
+![](https://github.com/beogivaljr/blorgs/blob/cf2f6c9eab54f735d5ab19b78a0b3d12f5cd4cba/doc_resources/level_design/piece_c/Blorgs%20Level%20Design.png)
 ## 2º Nível
 
 ![](https://github.com/beogivaljr/blorgs/blob/2328635469aac144944156e4a3c203749e5c161d/doc_resources/level_design/piece_c/Blorgs%20Level%20Design-2.png)
