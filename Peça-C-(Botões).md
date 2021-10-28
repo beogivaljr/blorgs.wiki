@@ -3,17 +3,16 @@
 
 _(Make names unique)_
 
-Botão quadrado e redondo
+Essa peça trata da questão dos nomes que são muito genéricos mas deveriam ser mais específicos.
 
-Exemplos (abstrato -> concreto):
-* `do_it()` -> `start_music()`
-* `manage_level_change()` -> `choose_next_level()`
+Exemplos (Genérico -> Específico):
+* `get_expiration()` -> `get_expiration_date()`, `is_expired()`
+* `get_employee_1()`, `get_employee_2()` -> `get_manager()`, `get_programmer()`
 
 ### Resumo
 
-O nível deve conter dois altares nos quais um minion pode ser "teleportado". Para criar a dificuldade de nomenclatura, funções cada portal tem uma função específica e as diferenças entre esses portais deve ser de difícil descrição. Nesse caso a diferença entre os portais será que um terá partículas ascendentes e o outro terá partículas descendentes.
+A diferenciação será forçada usando funções específicas para tipos de botões específicos. São dois tipos de botões, um quadrado, que desloca partes do chão, e um redondo, que desce e sobe pontes. A princípio será apresentado apenas o botão quadrado para o jogador A, espera-se que ele crie uma função do tipo `press(button)`. Em seguida, será apresentado ao jogador B o botão redondo, forçando-os a repensarem os nomes.
 
-Ideia solta para eu lembrar depois: "Minion no botão, para eu chegar até o minion; eu no botão para o minion chegar até onde eu estava; minion no outro botão para eu prosseguir"
 
 ## 1º Nível
 
