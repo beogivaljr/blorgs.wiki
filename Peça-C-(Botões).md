@@ -1,7 +1,7 @@
 ## Características gerais
 ### Diretriz
 
-_(Make names unique)_
+[_(Make names unique)_](https://hilton.org.uk/presentations/naming-guidelines#references)
 
 Essa peça trata da questão dos nomes que são muito genéricos mas deveriam ser mais específicos.
 
