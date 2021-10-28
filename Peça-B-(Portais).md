@@ -9,6 +9,8 @@ O nível deve conter dois altares nos quais um minion pode ser _respawnado_. Par
 
 ## 1º Nível
 
+![](https://github.com/beogivaljr/blorgs/blob/0d9c65c6f7bdee0a6ea2ff2d620c6d57813cc077/doc_resources/level_design/piece_b/Blorgs%20Level%20Design.png)
+
 ## 2º Nível
 
-## 3º Nível
+![](https://github.com/beogivaljr/blorgs/blob/0d9c65c6f7bdee0a6ea2ff2d620c6d57813cc077/doc_resources/level_design/piece_b/Blorgs%20Level%20Design-2.png)
