@@ -1,4 +1,4 @@
-# Peças A-2 e C-3
+# Peças A-2 e C-2
 
 **Funções novas**
 * `press_round(button)`
