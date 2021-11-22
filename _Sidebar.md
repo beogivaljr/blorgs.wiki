@@ -3,7 +3,7 @@
 * [Resumo](https://github.com/beogivaljr/blorgs/wiki/Blorgs)
 
 ### Níveis
-* [Sandbox](https://github.com/beogivaljr/blorgs/wiki/Sandbox-Mode)
+* [Sandbox](https://github.com/beogivaljr/blorgs/wiki/Sandbox)
 * [Labirinto 1](https://github.com/beogivaljr/blorgs/wiki/Labirinto-1)
 * [Labirinto 2](https://github.com/beogivaljr/blorgs/wiki/Labirinto-2)
 * [Labirinto 3](https://github.com/beogivaljr/blorgs/wiki/Labirinto-3)
