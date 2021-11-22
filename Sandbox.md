@@ -6,7 +6,7 @@
    * `move_to(location)`
    * `toggle_raise_lower(gate)`
 * **Jogador B**
-   * `climb(stairs)`
+   * `use_elevator(elevator)`
    * `press_square(button)`
 
 ***
