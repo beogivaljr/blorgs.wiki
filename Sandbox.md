@@ -31,8 +31,8 @@
 
 ## Pré-labirinto 4
 * **Jogador A**
-   * `invoke_descending(portal)`
-* **Jogador B**
    * -
+* **Jogador B**
+   * `invoke_descending(portal)`
 
 
