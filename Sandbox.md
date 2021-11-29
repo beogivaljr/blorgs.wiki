@@ -3,11 +3,11 @@
 ## Pré-labirinto 1
 
 * **Jogador A**
-   * `move_to(location)`
-   * `toggle_raise_lower(gate)`
-* **Jogador B**
    * `use_elevator(elevator)`
    * `press_square(button)`
+   * `toggle_raise_lower(gate)`
+* **Jogador B**
+   * `move_to(location)`
 
 ***
 
